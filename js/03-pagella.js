@@ -1,7 +1,7 @@
 // Traccia 03 · Lo scritto vale doppio
 
 /*
-   STEPS
+  STEPS
   1. Preparo la funzione calcolaMediaPonderata(votoScritto, votoOrale).
   2. Dentro la funzione restituisco la media dei voti (votoScritto + votoScritto + votoOrale) / 3.
   3. Stampo la media con un decimale.
